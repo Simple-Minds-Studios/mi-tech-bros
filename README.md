@@ -5,3 +5,7 @@ WESTERN MICHIGAN · HOME + SMALL BUSINESS TECH Clarity for everyday technology. 
 ## Public presentation
 
 https://simple-minds-studios.github.io/mi-tech-bros/
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
